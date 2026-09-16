@@ -57,7 +57,7 @@ Explore the sections below for complete documentation on every part of the frame
 ## Hardware Inclusivity
 
 I built HK to deliver top-tier performance on whatever hardware you have:
-- Laptop CPU (x86_64 or ARM): Native SIMD vector kernels (AVX2, AVX-512, NEON) unroll GEMV across registers, running inference with sub-microsecond layer retrieval.
+- Desktop CPU (x86_64 or ARM): Native SIMD vector kernels (AVX2, AVX-512, NEON) unroll GEMV across registers, running inference with sub-microsecond layer retrieval.
 - Apple Silicon (M1/M2/M3/M4): Direct 16KB page alignment maps cleanly into macOS Metal Unified Memory with zero memory copies.
 - NVIDIA GPUs: 128-byte warp coalescing and native Ampere 2:4 structured sparsity deliver double the compute throughput.
 - AMD GPUs & Intel NPUs: 4KB page alignment connects directly to ROCm DirectGMA and OpenVINO DMA without conversion.
